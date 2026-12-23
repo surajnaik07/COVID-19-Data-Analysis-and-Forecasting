@@ -59,3 +59,18 @@ This project demonstrates how Python libraries can be used for exploratory data 
 
 ## Author
 Suraj Naik
+
+
+## Project Visualizations
+
+### 1. Worldwide COVID-19 Trends
+![Worldwide Trends](outputs/worldwide_covid_trends.png)
+
+### 2. COVID-19 Trends in India
+![India Trends](outputs/india_covid_trends.png)
+
+### 3. Top 10 Countries
+![Top 10 Countries](outputs/top_10_countries.png)
+
+### 4. Seven-Day Forecast
+![COVID-19 Forecast](outputs/covid_7_day_forecast.png)
